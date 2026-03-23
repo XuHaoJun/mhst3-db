@@ -1,0 +1,8166 @@
+[
+  {
+    "id": "aptonoth",
+    "name": "草食龍",
+    "nameEN": "Aptonoth",
+    "nameJP": "アプトノス",
+    "species": "草食種",
+    "category": "草食種",
+    "normalAttack": "力量",
+    "specialAttacks": [],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "弱點",
+      "thunder": "弱點",
+      "ice": "弱點",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "✔",
+      "burn": "✔",
+      "paralysis": "✔",
+      "sleep": "✔",
+      "blastblight": "✔",
+      "bleeding": "✔",
+      "blind": "✔",
+      "stun": "✔",
+      "typeseal": "X",
+      "skillseal": "✔",
+      "cyclone": "✔",
+      "ko": "✔"
+    }
+  },
+  {
+    "id": "kelbi",
+    "name": "精靈鹿",
+    "nameEN": "Kelbi",
+    "nameJP": "ケルビ",
+    "species": "草食種",
+    "category": "草食種",
+    "normalAttack": "-",
+    "specialAttacks": []
+  },
+  {
+    "id": "moofah",
+    "name": "雲羊鹿",
+    "nameEN": "Moofah",
+    "nameJP": "モーファ",
+    "species": "草食種",
+    "category": "草食種",
+    "normalAttack": "-",
+    "specialAttacks": []
+  },
+  {
+    "id": "slagtoth",
+    "name": "垂皮龍",
+    "nameEN": "Slagtoth",
+    "nameJP": "ズワロポス",
+    "species": "草食種",
+    "category": "草食種",
+    "normalAttack": "力量",
+    "specialAttacks": []
+  },
+  {
+    "id": "bnahabra",
+    "name": "飛甲蟲",
+    "nameEN": "Bnahabra",
+    "nameJP": "ブナハブラ",
+    "species": "甲蟲種",
+    "category": "甲蟲種",
+    "normalAttack": "技巧",
+    "specialAttacks": [],
+    "statusResistance": {
+      "poison": "✔",
+      "burn": "✔",
+      "paralysis": "✔",
+      "sleep": "✔",
+      "blastblight": "✔",
+      "bleeding": "✔",
+      "blind": "✔",
+      "stun": "✔",
+      "typeseal": "X",
+      "skillseal": "✔",
+      "cyclone": "✔",
+      "ko": "✔"
+    }
+  },
+  {
+    "id": "altaroth",
+    "name": "甲蟲",
+    "nameEN": "Altaroth",
+    "nameJP": "オルタロス",
+    "species": "甲蟲種",
+    "category": "甲蟲種",
+    "normalAttack": "技巧",
+    "specialAttacks": []
+  },
+  {
+    "id": "kulu_ya_ku",
+    "name": "搔鳥",
+    "nameEN": "Kulu-Ya-Ku",
+    "nameJP": "クルルヤック",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "持石",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎：巨龍之骸",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★2",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 4,
+      "attack": 5,
+      "crit": 1,
+      "speed": 8,
+      "defense": 5,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "大弱點",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "ロックランチャー",
+      "ロックシールド",
+      "ロックスタンピード"
+    ]
+  },
+  {
+    "id": "yian_kut_ku",
+    "name": "怪鳥",
+    "nameEN": "Yian Kut-Ku",
+    "nameJP": "イャンクック",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "亞茲萊爾領域：花陽平原 / 亞茲萊爾領域：明鏡之湖",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★2",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 3,
+      "attack": 4,
+      "crit": 1,
+      "speed": 6,
+      "defense": 5,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "大弱點",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "❌",
+      "paralysis": "⭐",
+      "sleep": "⭐",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力初始值10",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "絆技強化【小～特】",
+      "存在感【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "アンストッパブル"
+    ]
+  },
+  {
+    "id": "blue_yian_kut_ku",
+    "name": "青怪鳥",
+    "nameEN": "Blue Yian Kut-Ku",
+    "nameJP": "イャンクック亜種",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "亞茲萊爾領域：巨樹山口 / 亞茲萊爾領域：厄石之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 4,
+      "attack": 5,
+      "crit": 1,
+      "speed": 6,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "大弱點",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "❌",
+      "paralysis": "⭐",
+      "sleep": "⭐",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力初始值10",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "絆技強化【小～特】",
+      "存在感【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "マックスタックル",
+      "火炎球",
+      "ビークインパクト"
+    ]
+  },
+  {
+    "id": "velocidrome",
+    "name": "迅猛龍王",
+    "nameEN": "Velocidrome",
+    "nameJP": "ドスランポス",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "亞茲萊爾領域：花陽平原",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★1",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 3,
+      "attack": 6,
+      "crit": 1,
+      "speed": 9,
+      "defense": 3,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "普通",
+      "thunder": "普通",
+      "ice": "大弱點",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "⭐",
+      "sleep": "⭐",
+      "blastblight": "⭐⭐",
+      "bleeding": "⭐⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "属性特攻・部位【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "耐毒【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "キラーストライク",
+      "威圧",
+      "ラピッドファング"
+    ]
+  },
+  {
+    "id": "pukei_pukei",
+    "name": "毒妖鳥",
+    "nameEN": "Pukei-Pukei",
+    "nameJP": "プケプケ",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "毒活性【用餐】",
+        "type": "速度"
+      },
+      {
+        "condition": "毒活性【啃咬】",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林：大瀑布 / 卡納爾塔密林：啼吠之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "無",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 4,
+      "crit": 1,
+      "speed": 6,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "ヴェノムブラスト",
+      "スピンテイル",
+      "ヴェノムショット"
+    ]
+  },
+  {
+    "id": "gypceros",
+    "name": "毒怪鳥",
+    "nameEN": "Gypceros",
+    "nameJP": "ゲリョス",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域：花陽平原 / 亞茲萊爾領域：厄石之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★2",
+      "attackElement": "無",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 4,
+      "crit": 1,
+      "speed": 5,
+      "defense": 6,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "耐性",
+      "ice": "弱點",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "❌❌",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "⭐",
+      "blastblight": "⭐",
+      "bleeding": "❌",
+      "blind": "❌",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "属性特攻・部位【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "耐毒【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "だましうち",
+      "フラッシュ",
+      "毒液"
+    ]
+  },
+  {
+    "id": "purple_gypceros",
+    "name": "紫毒鳥",
+    "nameEN": "Purple Gypceros",
+    "nameJP": "ゲリョス亜種",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域：巨樹山口",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "無",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 5,
+      "crit": 1,
+      "speed": 5,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "耐性",
+      "ice": "弱點",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "❌❌",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "⭐",
+      "blastblight": "⭐",
+      "bleeding": "❌",
+      "blind": "❌",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "属性特攻・部位【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "耐毒【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "猛毒液",
+      "フラッシュ",
+      "テイルスタナー"
+    ]
+  },
+  {
+    "id": "yian_garuga",
+    "name": "黑狼鳥",
+    "nameEN": "Yian Garuga",
+    "nameJP": "イャンガルルガ",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林：嚴界山 / 卡納爾塔密林：啼吠之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 4,
+      "attack": 6,
+      "crit": 6,
+      "speed": 7,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "微耐",
+      "ice": "弱點",
+      "dragon": "普通"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力初始值10",
+      "bingo5": "破龍力15"
+    },
+    "genes": [
+      "全力【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "オールチェイスT",
+      "フレアブラスト",
+      "ポイズンテイル"
+    ],
+    "canMutateTo": [
+      {
+        "result": "獨眼黑狼鳥",
+        "resultJP": "隻眼イャンガルルガ",
+        "condition": "①黑狼鳥生態等級S ②同生態系中有3隻以上隨行獸等級★4以上的魔物"
+      }
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸黑狼鳥",
+      "invasiveJP": "侵獣イャンガルルガ",
+      "region": "亞茲萊爾領域",
+      "location": "花陽之平原",
+      "requirement": "-",
+      "method": "弱冰屬性。通常技巧→憤怒力量→侵化力量。注意劇毒和火燒攻擊。憤怒模式A（蓄力x3，安全時間）和B交替出現。HP約30%後普攻變為連續閃耀爆裂（全體火燒）",
+      "unlocksMonster": "雌火龍"
+    }
+  },
+  {
+    "id": "deadeye_yian_garuga",
+    "name": "獨眼黑狼鳥",
+    "nameEN": "Deadeye Yian Garuga",
+    "nameJP": "隻眼イャンガルルガ",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異後加入生態系，再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 8,
+      "crit": 6,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "全力【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "狡猾な一撃",
+      "黒き凶風",
+      "ピッケルビーク"
+    ],
+    "mutatedFrom": {
+      "source": "黑狼鳥",
+      "condition": "①黑狼鳥生態等級S ②同生態系中有3隻以上隨行獸等級★4以上的魔物"
+    }
+  },
+  {
+    "id": "aknosom",
+    "name": "傘鳥",
+    "nameEN": "Aknosom",
+    "nameJP": "アケノシルム",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林：嚴界山 / 卡納爾塔密林：啼吠之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 6,
+      "crit": 1,
+      "speed": 6,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力初始值10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "全力【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "火球演舞",
+      "けんけん蹴り上げ",
+      "火球"
+    ]
+  },
+  {
+    "id": "great_izuchi",
+    "name": "鐮鼬龍王",
+    "nameEN": "Great Izuchi",
+    "nameJP": "オサイズチ",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林：啼吠之森 / 卡納爾塔密林：恩惠之丘",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★1",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 3,
+      "attack": 5,
+      "crit": 6,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "弱點",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "✔",
+      "burn": "✔",
+      "paralysis": "✔",
+      "sleep": "✔",
+      "blastblight": "✔",
+      "bleeding": "✔",
+      "blind": "✔",
+      "stun": "✔",
+      "typeseal": "X",
+      "skillseal": "✔",
+      "cyclone": "✔",
+      "ko": "✔"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "会心の咆哮",
+      "鎌刃連尾",
+      "鎌刃尾"
+    ]
+  },
+  {
+    "id": "velociprey",
+    "name": "迅猛龍",
+    "nameEN": "Velociprey",
+    "nameJP": "ランポス",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "statusResistance": {
+      "poison": "✔",
+      "burn": "✔",
+      "paralysis": "✔",
+      "sleep": "✔",
+      "blastblight": "✔",
+      "bleeding": "✔",
+      "blind": "✔",
+      "stun": "X",
+      "typeseal": "X",
+      "skillseal": "X",
+      "cyclone": "✔",
+      "ko": "✔"
+    }
+  },
+  {
+    "id": "izuchi",
+    "name": "鎌鼬龍",
+    "nameEN": "Izuchi",
+    "nameJP": "イズチ",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "大弱點",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "gargwa",
+    "name": "丸鳥",
+    "nameEN": "Gargwa",
+    "nameJP": "ガーグァ",
+    "species": "鳥龍種",
+    "category": "鳥龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "chatacabra",
+    "name": "纏蛙",
+    "nameEN": "Chatacabra",
+    "nameJP": "チャタカブラ",
+    "species": "兩棲種",
+    "category": "兩棲種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "礦物纏身",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域：巨樹山口 / 亞茲萊爾領域：厄石之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★1",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 4,
+      "crit": 1,
+      "speed": 4,
+      "defense": 4,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "微耐",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "⭐",
+      "paralysis": "⭐",
+      "sleep": "⭐",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "属性特攻・部位【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "耐毒【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】"
+    ]
+  },
+  {
+    "id": "tetranadon",
+    "name": "河童蛙",
+    "nameEN": "Tetranadon",
+    "nameJP": "ヨツミワドウ",
+    "species": "兩棲種",
+    "category": "兩棲種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "吃撐",
+        "type": "技巧"
+      }
+    ],
+    "locations": "卡納爾塔密林：大瀑布 / 卡納爾塔密林：瀑隱冰窟",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 7,
+      "crit": 1,
+      "speed": 4,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "速度2",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "加速【小～特】",
+      "ダンサー【小～特】",
+      "回避本能【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "アクアショット",
+      "百貫落とし",
+      "アイルーだまし"
+    ]
+  },
+  {
+    "id": "arzuros",
+    "name": "青熊獸",
+    "nameEN": "Arzuros",
+    "nameJP": "アオアシラ",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "卡納爾塔密林：恩惠之丘 / 卡納爾塔密林：大瀑布",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★2",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 4,
+      "crit": 1,
+      "speed": 5,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "耐性"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】"
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸青熊獸",
+      "invasiveJP": "侵獣アオアシラ",
+      "region": "卡納爾塔密林",
+      "location": "恩惠之丘",
+      "requirement": "-",
+      "method": "歸巢條件：耗盡青熊獸的蜂蜜。重點是殺死召喚出的普通青熊獸小怪，而非BOSS本體。若侵化態結束時場上仍有2隻青熊獸，會使出即死全體攻擊（蜂蜜爪）。對異常狀態（毒、爆破、麻痺）極度脆弱",
+      "unlocksMonster": "加爾克"
+    }
+  },
+  {
+    "id": "bishaten",
+    "name": "天狗獸",
+    "nameEN": "Bishaten",
+    "nameJP": "ビシュテンゴ",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "尾巴站立",
+        "type": "速度"
+      }
+    ],
+    "locations": "卡納爾塔密林：恩惠之丘 / 卡納爾塔密林：啼吠之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "無",
+      "abilities": {
+        "fly": true,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 6,
+      "crit": 1,
+      "speed": 7,
+      "defense": 4,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "微耐",
+      "thunder": "普通",
+      "ice": "大弱點",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "✔",
+      "burn": "✔",
+      "paralysis": "✔",
+      "sleep": "✔",
+      "blastblight": "✔",
+      "bleeding": "✔",
+      "blind": "✔",
+      "stun": "✔",
+      "typeseal": "X",
+      "skillseal": "✔",
+      "cyclone": "✔",
+      "ko": "✔"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "デカデカ柿",
+      "柿乱舞",
+      "独楽回し"
+    ]
+  },
+  {
+    "id": "blood_orange_bishaten",
+    "name": "緋天狗獸",
+    "nameEN": "Blood Orange Bishaten",
+    "nameJP": "ビシュテンゴ亜種",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎：天惠砂海",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 7,
+      "crit": 1,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "大独楽・廻天炎舞",
+      "滋養松笠",
+      "天狗の残火"
+    ]
+  },
+  {
+    "id": "blangonga",
+    "name": "雪獅子王",
+    "nameEN": "Blangonga",
+    "nameJP": "ドドブランゴ",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "桑提亞：冰河",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "冰",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 6,
+      "crit": 1,
+      "speed": 5,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "耐性",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "危機感【小～特】",
+      "真っ向勝負師【小～特】",
+      "氷属性防御力強化【小～特】",
+      "属性特攻・破竜【小～特】",
+      "絆技強化【小～特】",
+      "耐スキル封じ【小～特】",
+      "根性【小～中】",
+      "氷属性攻撃力強化【小～特】",
+      "スノーボールアタック",
+      "リフレッシュ",
+      "ホワイトブレス"
+    ]
+  },
+  {
+    "id": "goss_harag",
+    "name": "雪鬼獸",
+    "nameEN": "Goss Harag",
+    "nameJP": "ゴシャハギ",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "冰棍",
+        "type": "技巧"
+      },
+      {
+        "condition": "冰刃",
+        "type": "速度"
+      }
+    ],
+    "locations": "桑提亞：榮都古道",
+    "obtainMethod": "-",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "冰",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 8,
+      "crit": 1,
+      "speed": 4,
+      "defense": 3,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "耐性",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "會心率5",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "危機感【小～特】",
+      "真っ向勝負師【小～特】",
+      "氷属性防御力強化【小～特】",
+      "属性特攻・破竜【小～特】",
+      "絆技強化【小～特】",
+      "耐スキル封じ【小～特】",
+      "根性【小～中】",
+      "氷属性攻撃力強化【小～特】",
+      "鬼ノ鉄槌",
+      "氷斬ノ一閃",
+      "氷塊連撃"
+    ]
+  },
+  {
+    "id": "ajarakan",
+    "name": "赫猿獸",
+    "nameEN": "Ajarakan",
+    "nameJP": "アジャラカン",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎：天惠砂海",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "火",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 7,
+      "crit": 6,
+      "speed": 5,
+      "defense": 3,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "微耐",
+      "ice": "弱點",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "✔",
+      "burn": "✔",
+      "paralysis": "✔",
+      "sleep": "✔",
+      "blastblight": "✔",
+      "bleeding": "✔",
+      "blind": "✔",
+      "stun": "✔",
+      "typeseal": "X",
+      "skillseal": "✔",
+      "cyclone": "✔",
+      "ko": "✔"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "マグマ返し",
+      "天炎撃",
+      "溶岩落とし"
+    ]
+  },
+  {
+    "id": "canyne",
+    "name": "加爾克",
+    "nameEN": "Canyne",
+    "nameJP": "ガルク",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "locations": "卡納爾塔密林：恩惠之丘",
+    "obtainMethod": "侵獸青熊獸戰後的侵獸巢穴取得蛋",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 4,
+      "attack": 5,
+      "crit": 1,
+      "speed": 9,
+      "defense": 4,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "友愛の術",
+      "無属性強化の術",
+      "連撃の術"
+    ]
+  },
+  {
+    "id": "blango",
+    "name": "雪獅子",
+    "nameEN": "Blango",
+    "nameJP": "ブランゴ",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "力量",
+    "specialAttacks": [],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "普通",
+      "thunder": "普通",
+      "ice": "微耐",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "garangolm",
+    "name": "剛纏獸",
+    "nameEN": "Garangolm",
+    "nameJP": "ガランゴルム",
+    "species": "牙獸種",
+    "category": "牙獸種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "熔岩纏身",
+        "type": "速度"
+      },
+      {
+        "condition": "青苔纏身",
+        "type": "技巧"
+      }
+    ],
+    "locations": "卡納爾塔密林：嚴界山 / 塔基爾坎：巨龍之骸",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 5,
+      "crit": 1,
+      "speed": 4,
+      "defense": 8,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "微耐",
+      "fire": "普通",
+      "water": "普通",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "耐性"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "パンプアップ",
+      "スチームブレイク",
+      "アクアダンク"
+    ]
+  },
+  {
+    "id": "zinogre",
+    "name": "雷狼龍",
+    "nameEN": "Zinogre",
+    "nameJP": "ジンオウガ",
+    "species": "牙龍種",
+    "category": "牙龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "帶電",
+        "type": "技巧"
+      },
+      {
+        "condition": "超帶電",
+        "type": "力量"
+      }
+    ],
+    "locations": "-（侵獸巢穴）",
+    "obtainMethod": "塔基爾坎-奇岩帶西側高台的侵獸巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 7,
+      "crit": 1,
+      "speed": 7,
+      "defense": 6,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "弱點",
+      "thunder": "耐性",
+      "ice": "大弱點",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "會心率5",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "破竜力強化【中～特】",
+      "会心【小～特】",
+      "会心撃・絆【小～特】",
+      "雷属性防御力強化【小～特】",
+      "スタミナ急速回復【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "ハイボルテージ",
+      "雷迅掌"
+    ],
+    "canMutateTo": [
+      {
+        "result": "獄狼龍",
+        "resultJP": "ジンオウガ亜種",
+        "condition": "雷狼龍生態等級A以上"
+      },
+      {
+        "result": "金雷公雷狼龍",
+        "resultJP": "金雷公ジンオウガ",
+        "condition": "①雷狼龍或獄狼龍生態等級S ②同生態系中存在泡狐龍"
+      }
+    ]
+  },
+  {
+    "id": "stygian_zinogre",
+    "name": "獄狼龍",
+    "nameEN": "Stygian Zinogre",
+    "nameJP": "ジンオウガ亜種",
+    "species": "牙龍種",
+    "category": "牙龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      },
+      {
+        "condition": "龍氣",
+        "type": "力量"
+      }
+    ],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異後加入生態系，再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "龍",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 9,
+      "crit": 1,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "耐性",
+      "fire": "微耐",
+      "water": "弱點",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力初始值10",
+      "bingo5": "破龍力15"
+    },
+    "genes": [
+      "会心撃・回復【小～特】",
+      "耐即死【小～特】",
+      "龍属性防御力強化【小～特】",
+      "耐裂傷【小～特】",
+      "会心【小～特】",
+      "タイマン好き【小～特】",
+      "耐状態異常【小～特】",
+      "龍属性攻撃力強化【小～特】",
+      "龍神掌",
+      "ドラゴンオーバー",
+      "蝕龍蟲弾"
+    ],
+    "canMutateTo": [
+      {
+        "result": "金雷公雷狼龍",
+        "resultJP": "金雷公ジンオウガ",
+        "condition": "①雷狼龍或獄狼龍生態等級S ②同生態系中存在泡狐龍"
+      }
+    ],
+    "mutatedFrom": {
+      "source": "雷狼龍",
+      "condition": "雷狼龍生態等級A以上"
+    }
+  },
+  {
+    "id": "thunderlord_zinogre",
+    "name": "金雷公雷狼龍",
+    "nameEN": "Thunderlord Zinogre",
+    "nameJP": "金雷公ジンオウガ",
+    "species": "牙龍種",
+    "category": "牙龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異後加入生態系，再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 10,
+      "crit": 1,
+      "speed": 7,
+      "defense": 2,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "會心率5",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "破竜力強化【中～特】",
+      "会心【小～特】",
+      "会心撃・絆【小～特】",
+      "雷属性防御力強化【小～特】",
+      "スタミナ急速回復【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "落雷",
+      "ウルトラボルテージ",
+      "重雷光虫弾"
+    ],
+    "mutatedFrom": {
+      "source": "雷狼龍 / 獄狼龍",
+      "condition": "①雷狼龍或獄狼龍生態等級S ②同生態系中存在泡狐龍"
+    }
+  },
+  {
+    "id": "lunagaron",
+    "name": "冰狼龍",
+    "nameEN": "Lunagaron",
+    "nameJP": "ルナガロン",
+    "species": "牙龍種",
+    "category": "牙龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "冰鎧",
+        "type": "力量"
+      }
+    ],
+    "locations": "桑提亞：榮都古道",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "冰",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 7,
+      "crit": 1,
+      "speed": 8,
+      "defense": 4,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "弱點",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "普通",
+      "ice": "耐性",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "破龍力10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "危機感【小～特】",
+      "真っ向勝負師【小～特】",
+      "氷属性防御力強化【小～特】",
+      "属性特攻・破竜【小～特】",
+      "絆技強化【小～特】",
+      "耐スキル封じ【小～特】",
+      "根性【小～中】",
+      "氷属性攻撃力強化【小～特】",
+      "クレセントストライク",
+      "フロストコート",
+      "サッドネスブレス"
+    ]
+  },
+  {
+    "id": "tobi_kadachi",
+    "name": "飛雷龍",
+    "nameEN": "Tobi-Kadachi",
+    "nameJP": "トビカガチ",
+    "species": "牙龍種",
+    "category": "牙龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "帶電",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域：巨樹山口",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": true,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 4,
+      "attack": 6,
+      "crit": 6,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "大弱點",
+      "thunder": "耐性",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "⭐",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "會心率5",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "破竜力強化【小～特】",
+      "属性特攻・部位【小～特】",
+      "シンクロ【小～特】",
+      "雷属性防御力強化【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "ハイボルテージ",
+      "ライデングルマ",
+      "イナズマオトシ"
+    ]
+  },
+  {
+    "id": "odogaron",
+    "name": "慘爪龍",
+    "nameEN": "Odogaron",
+    "nameJP": "オドガロン",
+    "species": "牙龍種",
+    "category": "牙龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      },
+      {
+        "condition": "暴走",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎：死之淵",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 7,
+      "crit": 6,
+      "speed": 8,
+      "defense": 3,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "大弱點",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "蜻蛉返し蹴り",
+      "惨爪",
+      "捕食"
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸慘爪龍",
+      "invasiveJP": "侵獣オドガロン",
+      "region": "塔基爾坎",
+      "location": "奇岩帶西方高台（夜間限定）",
+      "requirement": "泥翁龍（需有掀起泥浪/泥沼地獄技能）＋穿刺武器（弓/銃槍）",
+      "method": "歸巢條件：在侵襲：紅蓮爪時同時完成「爪子部位破壞」和「身上有淤泥陷阱DEBUFF」。用穿刺武器一直打爪子，隨行獸持續使用掀起泥浪/泥沼地獄疊泥DEBUFF",
+      "unlocksMonster": "雷狼龍"
+    }
+  },
+  {
+    "id": "ebony_odogaron",
+    "name": "兇爪龍",
+    "nameEN": "Ebony Odogaron",
+    "nameJP": "オドガロン亜種",
+    "species": "牙龍種",
+    "category": "牙龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      },
+      {
+        "condition": "暴走",
+        "type": "力量"
+      }
+    ],
+    "locations": "桑提亞：聖域・舊都拉茲里恩",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "龍",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 9,
+      "crit": 6,
+      "speed": 8,
+      "defense": 1,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "弱點",
+      "thunder": "弱點",
+      "ice": "弱點",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "破龍力15"
+    },
+    "genes": [
+      "会心撃・回復【小～特】",
+      "耐即死【小～特】",
+      "龍属性防御力強化【小～特】",
+      "耐裂傷【小～特】",
+      "会心【小～特】",
+      "タイマン好き【小～特】",
+      "耐状態異常【小～特】",
+      "龍属性攻撃力強化【小～特】",
+      "龍の息吹",
+      "強化捕食",
+      "龍連撃"
+    ]
+  },
+  {
+    "id": "magnamalo",
+    "name": "怨虎龍",
+    "nameEN": "Magnamalo",
+    "nameJP": "マガイマガド",
+    "species": "牙龍種",
+    "category": "牙龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "鬼火臨界",
+        "type": "技巧"
+      },
+      {
+        "condition": "鬼火纏身",
+        "type": "力量"
+      }
+    ],
+    "locations": "桑提亞：榮都古道",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 8,
+      "crit": 1,
+      "speed": 7,
+      "defense": 6,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "尾槍・螺旋突き",
+      "大鬼火怨み返し",
+      "鬼火弾"
+    ]
+  },
+  {
+    "id": "barroth",
+    "name": "土砂龍",
+    "nameEN": "Barroth",
+    "nameJP": "ボルボロス",
+    "species": "獸龍種",
+    "category": "獸龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "泥鎧",
+        "type": "技巧"
+      }
+    ],
+    "locations": "塔基爾坎：巨龍之骸",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 4,
+      "crit": 1,
+      "speed": 6,
+      "defense": 8,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "耐性",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "普通"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "マッドスプラッシュ",
+      "マッドアーマー",
+      "デバフチェイスS"
+    ]
+  },
+  {
+    "id": "jade_barroth",
+    "name": "冰碎龍",
+    "nameEN": "Jade Barroth",
+    "nameJP": "ボルボロス亜種",
+    "species": "獸龍種",
+    "category": "獸龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "冰鎧",
+        "type": "技巧"
+      },
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "桑提亞：榮都古道",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "冰",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 5,
+      "crit": 1,
+      "speed": 6,
+      "defense": 7,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "耐性",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "耐性",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "會心率5",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "危機感【小～特】",
+      "真っ向勝負師【小～特】",
+      "氷属性防御力強化【小～特】",
+      "属性特攻・破竜【小～特】",
+      "絆技強化【小～特】",
+      "耐スキル封じ【小～特】",
+      "根性【小～中】",
+      "氷属性攻撃力強化【小～特】",
+      "アイスアーマー",
+      "アイススプラッシュ",
+      "デバフチェイスP"
+    ]
+  },
+  {
+    "id": "diablos",
+    "name": "角龍",
+    "nameEN": "Diablos",
+    "nameJP": "ディアブロス",
+    "species": "飛龍種",
+    "category": "獸龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "塔基爾坎：奇岩帶",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 7,
+      "crit": 1,
+      "speed": 7,
+      "defense": 7,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "弱點",
+      "thunder": "微耐",
+      "ice": "大弱點",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "パワーチャージ",
+      "マックスホーン",
+      "リベンジタックル"
+    ],
+    "canMutateTo": [
+      {
+        "result": "鏖魔角龍",
+        "resultJP": "鏖魔ディアブロス",
+        "condition": "①角龍或黑角龍生態等級S ②在塔基爾坎「天惠砂海」中存在角龍或黑角龍"
+      }
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸角龍",
+      "invasiveJP": "侵獣ディアブロス",
+      "region": "塔基爾坎",
+      "location": "巨龍之骸東南（夜間限定）",
+      "requirement": "有「隕星槌」技能的大錘＋孵技：太陽之咆哮",
+      "method": "歸巢條件：角龍遁地後左右出現沙塵，用隕星槌砸「最右邊」的目標即可強制倒地＋取消遁地。用太陽之咆哮充滿羈絆值備用。HP約50%後獄咆哮替換為全體攻擊麥克斯角",
+      "unlocksMonster": "轟龍"
+    }
+  },
+  {
+    "id": "black_diablos",
+    "name": "黑角龍",
+    "nameEN": "Black Diablos",
+    "nameJP": "ディアブロス亜種",
+    "species": "飛龍種",
+    "category": "獸龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "塔基爾坎：奇岩帶 / 塔基爾坎：死之淵",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 8,
+      "crit": 1,
+      "speed": 7,
+      "defense": 5,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "弱點",
+      "thunder": "普通",
+      "ice": "大弱點",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "✔",
+      "burn": "✔",
+      "paralysis": "✔",
+      "sleep": "✔",
+      "blastblight": "✔",
+      "bleeding": "✔",
+      "blind": "✔",
+      "stun": "✔",
+      "typeseal": "X",
+      "skillseal": "✔",
+      "cyclone": "✔",
+      "ko": "✔"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "デスホーン",
+      "パワーチャージ",
+      "大咆哮"
+    ],
+    "canMutateTo": [
+      {
+        "result": "鏖魔角龍",
+        "resultJP": "鏖魔ディアブロス",
+        "condition": "①角龍或黑角龍生態等級S ②在塔基爾坎「天惠砂海」中存在角龍或黑角龍"
+      }
+    ]
+  },
+  {
+    "id": "bloodbath_diablos",
+    "name": "鏖魔角龍",
+    "nameEN": "Bloodbath Diablos",
+    "nameJP": "鏖魔ディアブロス",
+    "species": "飛龍種",
+    "category": "獸龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異後加入生態系，再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 9,
+      "attack": 10,
+      "crit": 1,
+      "speed": 7,
+      "defense": 2,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "獄咆哮",
+      "ヘルホーン",
+      "ヘルブレイカー"
+    ],
+    "mutatedFrom": {
+      "source": "角龍 / 黑角龍",
+      "condition": "①角龍或黑角龍生態等級S ②在塔基爾坎「天惠砂海」中存在角龍或黑角龍"
+    }
+  },
+  {
+    "id": "glavenus",
+    "name": "斬龍",
+    "nameEN": "Glavenus",
+    "nameJP": "ディノバルド",
+    "species": "獸龍種",
+    "category": "獸龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "蓄熱",
+        "type": "技巧"
+      },
+      {
+        "condition": "紅刃",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎：奇岩帶",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "火",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 8,
+      "crit": 1,
+      "speed": 5,
+      "defense": 6,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "微耐",
+      "ice": "弱點",
+      "dragon": "普通"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "斬熱刃",
+      "フレアチャクラム",
+      "レッドヒート"
+    ],
+    "canMutateTo": [
+      {
+        "result": "燼滅刃斬龍",
+        "resultJP": "燼滅刃ディノバルド",
+        "condition": "①斬龍生態等級S ②同生態系中有4隻以上持銳利刃的魔物"
+      }
+    ]
+  },
+  {
+    "id": "hellblade_glavenus",
+    "name": "燼滅刃斬龍",
+    "nameEN": "Hellblade Glavenus",
+    "nameJP": "燼滅刃ディノバルド",
+    "species": "獸龍種",
+    "category": "獸龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異後加入生態系，再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "火",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 10,
+      "crit": 1,
+      "speed": 5,
+      "defense": 1,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "斬熱刃",
+      "赫焔刃",
+      "灼熱刃"
+    ],
+    "mutatedFrom": {
+      "source": "斬龍",
+      "condition": "①斬龍生態等級S ②同生態系中有4隻以上持銳利刃的魔物"
+    }
+  },
+  {
+    "id": "deviljho",
+    "name": "恐暴龍",
+    "nameEN": "Deviljho",
+    "nameJP": "イビルジョー",
+    "species": "獸龍種",
+    "category": "獸龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      },
+      {
+        "condition": "龍氣",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林：嚴界山 / 桑提亞：聖域・舊都拉茲里恩",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "龍",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 9,
+      "crit": 1,
+      "speed": 5,
+      "defense": 2,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "普通",
+      "thunder": "大弱點",
+      "ice": "微耐",
+      "dragon": "大弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力初始值10",
+      "bingo5": "破龍力15"
+    },
+    "genes": [
+      "会心撃・回復【小～特】",
+      "耐即死【小～特】",
+      "龍属性防御力強化【小～特】",
+      "耐裂傷【小～特】",
+      "会心【小～特】",
+      "タイマン好き【小～特】",
+      "耐状態異常【小～特】",
+      "龍属性攻撃力強化【小～特】",
+      "パンプアップ",
+      "ドラゴンブラスト",
+      "ドラゴンイーター"
+    ]
+  },
+  {
+    "id": "anjanath",
+    "name": "蠻顎龍",
+    "nameEN": "Anjanath",
+    "nameJP": "アンジャナフ",
+    "species": "獸龍種",
+    "category": "獸龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "發熱",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域：巨樹山口",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "火",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 1,
+      "speed": 5,
+      "defense": 4,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "❌",
+      "paralysis": "⭐",
+      "sleep": "⭐",
+      "blastblight": "❌",
+      "bleeding": "⭐",
+      "blind": "⭐⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "絆技強化【小～特】",
+      "存在感【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "バーニングブラスト",
+      "ヒートアップ",
+      "バーニングファング"
+    ]
+  },
+  {
+    "id": "fulgur_anjanath",
+    "name": "雷顎龍",
+    "nameEN": "Fulgur Anjanath",
+    "nameJP": "アンジャナフ亜種",
+    "species": "獸龍種",
+    "category": "獸龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "帶電",
+        "type": "速度"
+      }
+    ],
+    "locations": "桑提亞：榮都古道",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 8,
+      "crit": 1,
+      "speed": 5,
+      "defense": 2,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "弱點",
+      "thunder": "耐性",
+      "ice": "大弱點",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "會心率5",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "破竜力強化【小～特】",
+      "属性特攻・部位【小～特】",
+      "シンクロ【小～特】",
+      "雷属性防御力強化【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "ワイルドファング",
+      "サンダーランペイジ",
+      "プラズマリキッド"
+    ]
+  },
+  {
+    "id": "brachydios",
+    "name": "碎龍",
+    "nameEN": "Brachydios",
+    "nameJP": "ブラキディオス",
+    "species": "獸龍種",
+    "category": "獸龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "黏菌活化",
+        "type": "速度"
+      },
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "桑提亞：冰河",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 9,
+      "crit": 1,
+      "speed": 5,
+      "defense": 3,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "スマッシュボム",
+      "ボンバーオーラ",
+      "粘菌スタンプ"
+    ]
+  },
+  {
+    "id": "plesioth",
+    "name": "水龍",
+    "nameEN": "Plesioth",
+    "nameJP": "ガノトトス",
+    "species": "魚龍種",
+    "category": "魚龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "亞茲萊爾領域：明鏡之湖",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 6,
+      "crit": 1,
+      "speed": 7,
+      "defense": 5,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "⭐",
+      "paralysis": "⭐⭐",
+      "sleep": "❌",
+      "blastblight": "❌",
+      "bleeding": "⭐",
+      "blind": "⭐⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "會心率5",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐裂傷【小～特】",
+      "真っ向勝負師【小～特】",
+      "不屈【小～特】",
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "回避本能【小～特】",
+      "スタミナ増強【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "アクアジェット",
+      "スリープファング",
+      "ランニングガノス"
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸水龍",
+      "invasiveJP": "侵獣ガノトトス",
+      "region": "亞茲萊爾領域",
+      "location": "明鏡之湖（北邊洞窟，夜間限定）",
+      "requirement": "火屬性大錘",
+      "method": "用火屬性大錘攻擊頭部進行部位破壞即可歸巢。侵化態為技巧型，注意超滅氣攻擊，可用預防旋律防止。HP約40%以下後行動變得混亂，會使用更多全體攻擊",
+      "unlocksMonster": "海龍"
+    }
+  },
+  {
+    "id": "green_plesioth",
+    "name": "翠水龍",
+    "nameEN": "Green Plesioth",
+    "nameJP": "ガノトトス亜種",
+    "species": "魚龍種",
+    "category": "魚龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域：明鏡之湖 / 塔基爾坎：天惠砂海",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 7,
+      "crit": 1,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "微耐",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "⭐",
+      "paralysis": "⭐⭐",
+      "sleep": "❌",
+      "blastblight": "❌",
+      "bleeding": "⭐",
+      "blind": "⭐⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "會心率5",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐裂傷【小～特】",
+      "真っ向勝負師【小～特】",
+      "不屈【小～特】",
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "回避本能【小～特】",
+      "スタミナ増強【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "ヒドロブラスト",
+      "亜空間タックル",
+      "ラッシュガノス"
+    ]
+  },
+  {
+    "id": "lagiacrus",
+    "name": "海龍",
+    "nameEN": "Lagiacrus",
+    "nameJP": "ラギアクルス",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      },
+      {
+        "condition": "蓄電",
+        "type": "技巧"
+      }
+    ],
+    "locations": "-（侵獸巢穴）",
+    "obtainMethod": "亞茲萊爾領域-明鏡之湖北側洞窟的侵獸巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 1,
+      "speed": 6,
+      "defense": 7,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "耐性",
+      "ice": "普通",
+      "dragon": "弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "會心率5",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "破竜力強化【小～特】",
+      "属性特攻・部位【小～特】",
+      "シンクロ【小～特】",
+      "雷属性防御力強化【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "サンダーオーラ",
+      "ワイルドファング",
+      "エレキブレス"
+    ],
+    "canMutateTo": [
+      {
+        "result": "白海龍",
+        "resultJP": "ラギアクルス亜種",
+        "condition": "海龍生態等級A以上"
+      }
+    ]
+  },
+  {
+    "id": "ivory_lagiacrus",
+    "name": "白海龍",
+    "nameEN": "Ivory Lagiacrus",
+    "nameJP": "ラギアクルス亜種",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      },
+      {
+        "condition": "蓄電",
+        "type": "技巧"
+      }
+    ],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異後加入生態系，再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 8,
+      "crit": 1,
+      "speed": 6,
+      "defense": 5,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "微耐",
+      "thunder": "耐性",
+      "ice": "普通",
+      "dragon": "大弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "耐力恢復力2",
+      "bingo3": "會心率5",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "破竜力強化【小～特】",
+      "属性特攻・部位【小～特】",
+      "シンクロ【小～特】",
+      "雷属性防御力強化【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "王者の威圧",
+      "プラズマプレッシャー",
+      "プラズマブラスト"
+    ],
+    "mutatedFrom": {
+      "source": "海龍",
+      "condition": "海龍生態等級A以上"
+    }
+  },
+  {
+    "id": "mizutsune",
+    "name": "泡狐龍",
+    "nameEN": "Mizutsune",
+    "nameJP": "タマミツネ",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "泡沫",
+        "type": "速度"
+      }
+    ],
+    "locations": "-（侵獸巢穴）",
+    "obtainMethod": "卡納爾塔密林北側瀑隱冰窟的侵獸巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 6,
+      "crit": 6,
+      "speed": 5,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "微耐",
+      "dragon": "弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "速度2",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "加速【小～特】",
+      "ダンサー【小～特】",
+      "回避本能【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "泡沫・水月揺らし",
+      "泡沫の舞",
+      "ハイドロショット"
+    ],
+    "canMutateTo": [
+      {
+        "result": "天眼泡狐龍",
+        "resultJP": "天眼タマミツネ",
+        "condition": "①泡狐龍生態等級S ②同生態系中存在雷狼龍系統"
+      }
+    ]
+  },
+  {
+    "id": "soulseer_mizutsune",
+    "name": "天眼泡狐龍",
+    "nameEN": "Soulseer Mizutsune",
+    "nameJP": "天眼タマミツネ",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異後加入生態系，再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 8,
+      "crit": 6,
+      "speed": 5,
+      "defense": 2,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "會心率5",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "加速【小～特】",
+      "ダンサー【小～特】",
+      "回避本能【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "螺旋チェイス",
+      "毛づくろい",
+      "狐火砲"
+    ],
+    "mutatedFrom": {
+      "source": "泡狐龍",
+      "condition": "①泡狐龍生態等級S ②同生態系中存在雷狼龍系統"
+    }
+  },
+  {
+    "id": "almudron",
+    "name": "泥翁龍",
+    "nameEN": "Almudron",
+    "nameJP": "オロミドロ",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      },
+      {
+        "condition": "泥球",
+        "type": "速度"
+      }
+    ],
+    "locations": "塔基爾坎：巨龍之骸",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 1,
+      "speed": 6,
+      "defense": 5,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "速度2",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "ダンサー【小～特】",
+      "回避性能【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "火事場力【小～特】",
+      "泥土充填",
+      "泥沼地獄",
+      "泥波起こし"
+    ]
+  },
+  {
+    "id": "ludroth",
+    "name": "水生獸",
+    "nameEN": "Ludroth",
+    "nameJP": "ルドロス",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "弱點",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐⭐",
+      "paralysis": "⭐⭐",
+      "sleep": "⭐",
+      "blastblight": "⭐⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "royal_ludroth",
+    "name": "水獸",
+    "nameEN": "Royal Ludroth",
+    "nameJP": "ロアルドロス",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域：花陽平原 / 亞茲萊爾領域：明鏡之湖",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★2",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 4,
+      "attack": 5,
+      "crit": 1,
+      "speed": 6,
+      "defense": 4,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "⭐⭐",
+      "paralysis": "⭐",
+      "sleep": "⭐",
+      "blastblight": "⭐⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "速度2",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐裂傷【小～特】",
+      "真っ向勝負師【小～特】",
+      "不屈【小～特】",
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "回避本能【小～特】",
+      "スタミナ増強【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "マックスローリング",
+      "アクアショット",
+      "スプラッシュアタック"
+    ]
+  },
+  {
+    "id": "purple_ludroth",
+    "name": "紫水獸",
+    "nameEN": "Purple Ludroth",
+    "nameJP": "ロアルドロス亜種",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "卡納爾塔密林：大瀑布 / 卡納爾塔密林：恩惠之丘",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 6,
+      "crit": 1,
+      "speed": 6,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "速度2",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "加速【小～特】",
+      "ダンサー【小～特】",
+      "回避本能【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "ハイポイゾネーター",
+      "ポイゾネーター",
+      "ポイズンハザード"
+    ]
+  },
+  {
+    "id": "somnacanth",
+    "name": "人魚龍",
+    "nameEN": "Somnacanth",
+    "nameJP": "イソネミクニ",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "豎尾",
+        "type": "速度"
+      }
+    ],
+    "locations": "卡納爾塔密林：大瀑布 / 卡納爾塔密林：瀑隱冰窟",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 5,
+      "crit": 1,
+      "speed": 7,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "速度2",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "加速【小～特】",
+      "ダンサー【小～特】",
+      "回避本能【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "黄泉への誘い",
+      "異常の歌",
+      "睡眠粉塵"
+    ]
+  },
+  {
+    "id": "aurora_somnacanth",
+    "name": "冰人魚龍",
+    "nameEN": "Aurora Somnacanth",
+    "nameJP": "イソネミクニ亜種",
+    "species": "海龍種",
+    "category": "海龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "豎尾",
+        "type": "速度"
+      }
+    ],
+    "locations": "卡納爾塔密林：嚴界山 / 卡納爾塔密林：瀑隱冰窟",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "冰",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": true,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 6,
+      "crit": 1,
+      "speed": 7,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "耐性",
+      "dragon": "弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "破龍力10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "真っ向勝負師【小～特】",
+      "氷属性防御力強化【小～特】",
+      "属性特攻・破竜【小～特】",
+      "絆技強化【小～特】",
+      "耐スキル封じ【小～特】",
+      "氷属性攻撃力強化【小～特】",
+      "氷撃の歌",
+      "氷撃の転廻",
+      "氷撃の突進"
+    ]
+  },
+  {
+    "id": "ceanataur",
+    "name": "盾蟹",
+    "nameEN": "Ceanataur",
+    "nameJP": "ガミザミ",
+    "species": "甲殼種",
+    "category": "甲殼種",
+    "normalAttack": "力量",
+    "specialAttacks": [],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "微耐",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "shogun_ceanataur",
+    "name": "鎌蟹",
+    "nameEN": "Shogun Ceanataur",
+    "nameJP": "ショウグンギザミ",
+    "species": "甲殼種",
+    "category": "甲殼種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "無背殼",
+        "type": "技巧"
+      },
+      {
+        "condition": "背殼【貝殼】",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎：巨龍之骸",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "水",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 4,
+      "attack": 5,
+      "crit": 6,
+      "speed": 8,
+      "defense": 6,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "微耐",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐睡眠【小～特】",
+      "水属性防御力強化【小～特】",
+      "ダンサー【小～特】",
+      "回避性能【小～特】",
+      "水属性攻撃力強化【小～特】",
+      "火事場力【小～特】",
+      "スラッシュホールド",
+      "激流一閃",
+      "デスサイズ"
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸鎌蟹",
+      "invasiveJP": "侵獣ショウグンギザミ",
+      "region": "卡納爾塔密林",
+      "location": "瀑布隱藏冰窟（夜間限定）",
+      "requirement": "同時有守勢之歌與飛躍旋律的笛子＋硬化藥",
+      "method": "歸巢條件：①第1回合對隨行獸使用硬化藥 ②第2回合用飛躍旋律將防禦提升至【大】 ③第3回合隨行獸承受侵襲：鐵塊斬。殼（頭蓋骨）型態為力量，侵化速度型，脫殼技巧型。殼型態時有反擊準備，不要攻擊。侵化態攻擊藍/黃線=速度，紅線=鐵塊斬",
+      "unlocksMonster": "泡狐龍"
+    }
+  },
+  {
+    "id": "nerscylla",
+    "name": "影蜘蛛",
+    "nameEN": "Nerscylla",
+    "nameJP": "ネルスキュラ",
+    "species": "鋏角種",
+    "category": "鋏角種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "亞茲萊爾領域：花陽平原 / 亞茲萊爾領域：厄石之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 4,
+      "attack": 4,
+      "crit": 1,
+      "speed": 5,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "❌",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "属性特攻・部位【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "耐毒【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】"
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸影蜘蛛",
+      "invasiveJP": "侵獣ネルスキュラ",
+      "region": "卡納爾塔密林",
+      "location": "恩惠之丘東方河道（夜間限定）",
+      "requirement": "有「龍擊砲」技能的銃槍",
+      "method": "侵化態會隱身，只有龍擊砲和羈絆技能命中。在侵襲：死亡剪刀回合使用龍擊砲可造成強制倒地＋解除隱身。確保耐力72以上。注意睡眠、毒、封印、即死等異常狀態，可用預防旋律防範。HP約40%後死亡剪刀時機會改變來騙龍擊砲",
+      "unlocksMonster": "迅龍"
+    }
+  },
+  {
+    "id": "shrouded_nerscylla",
+    "name": "骸蜘蛛",
+    "nameEN": "Shrouded Nerscylla",
+    "nameJP": "ネルスキュラ亜種",
+    "species": "鋏角種",
+    "category": "鋏角種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "塔基爾坎：奇岩帶",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 6,
+      "crit": 1,
+      "speed": 5,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "ポイズンニードル",
+      "毒痺チェイス",
+      "スパイダーペイン"
+    ]
+  },
+  {
+    "id": "rakna_kadaki",
+    "name": "妃蜘蛛",
+    "nameEN": "Rakna-Kadaki",
+    "nameJP": "ヤツカダキ",
+    "species": "鋏角種",
+    "category": "鋏角種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "蓄絲",
+        "type": "技巧"
+      },
+      {
+        "condition": "",
+        "type": "纏絲【腳】: 技巧"
+      },
+      {
+        "condition": "纏絲【繭】",
+        "type": "速度"
+      }
+    ],
+    "locations": "塔基爾坎：死之淵",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "火",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 6,
+      "crit": 6,
+      "speed": 6,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "弱點",
+      "thunder": "普通",
+      "ice": "大弱點",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力初始值10",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "蜘蛛糸の一閃",
+      "炎舞踏廻",
+      "デバフチェイスT"
+    ]
+  },
+  {
+    "id": "rachnoid",
+    "name": "蛛蟲",
+    "nameEN": "Rachnoid",
+    "nameJP": "ツケヒバキ",
+    "species": "鋏角種",
+    "category": "鋏角種",
+    "normalAttack": "技巧",
+    "specialAttacks": []
+  },
+  {
+    "id": "nibelsnarf",
+    "name": "潛口龍",
+    "nameEN": "Nibelsnarf",
+    "nameJP": "ハプルボッカ",
+    "species": "蛇龍種",
+    "category": "蛇龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "",
+        "type": "[憤怒"
+      },
+      {
+        "condition": "",
+        "type": "擬態]: 速度"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "大弱點",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "remobra",
+    "name": "翼蛇龍",
+    "nameEN": "Remobra",
+    "nameJP": "ガブラス",
+    "species": "蛇龍種",
+    "category": "蛇龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": []
+  },
+  {
+    "id": "paolumu",
+    "name": "浮空龍",
+    "nameEN": "Paolumu",
+    "nameJP": "パオウルムー",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "滯空",
+        "type": "速度"
+      }
+    ],
+    "locations": "亞茲萊爾領域：厄石之森",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "無",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 3,
+      "crit": 1,
+      "speed": 5,
+      "defense": 6,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "弱點",
+      "ice": "微耐",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "⭐⭐",
+      "paralysis": "⭐",
+      "sleep": "⭐⭐",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "属性特攻・部位【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "耐毒【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "キラープレス",
+      "エアショット",
+      "リベンジアタック"
+    ]
+  },
+  {
+    "id": "rathian",
+    "name": "雌火龍",
+    "nameEN": "Rathian",
+    "nameJP": "リオレイア",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "-（侵獸巢穴）",
+    "obtainMethod": "亞茲萊爾領域的侵獸巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 6,
+      "crit": 1,
+      "speed": 7,
+      "defense": 6,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "微耐",
+      "dragon": "大弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "絆技強化【小～特】",
+      "存在感【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "フレアブラスト"
+    ],
+    "canMutateTo": [
+      {
+        "result": "櫻火龍",
+        "resultJP": "リオレイア亜種",
+        "condition": "雌火龍生態等級B以上"
+      },
+      {
+        "result": "紫毒姬火龍",
+        "resultJP": "紫毒姫リオレイア",
+        "condition": "①雌火龍或櫻火龍生態等級S ②生態系中有3隻以上持毒的魔物"
+      }
+    ]
+  },
+  {
+    "id": "pink_rathian",
+    "name": "櫻火龍",
+    "nameEN": "Pink Rathian",
+    "nameJP": "リオレイア亜種",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（雌火龍生態等級B），再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 1,
+      "speed": 7,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "大弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "絆技強化【小～特】",
+      "存在感【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "ブレイブフレア",
+      "ヴェノムスイープ",
+      "フレアクラスター"
+    ],
+    "canMutateTo": [
+      {
+        "result": "紫毒姬火龍",
+        "resultJP": "紫毒姫リオレイア",
+        "condition": "①雌火龍或櫻火龍生態等級S ②生態系中有3隻以上持毒的魔物"
+      }
+    ],
+    "mutatedFrom": {
+      "source": "雌火龍",
+      "condition": "雌火龍生態等級B以上"
+    }
+  },
+  {
+    "id": "dreadqueen_rathian",
+    "name": "紫毒姬火龍",
+    "nameEN": "Dreadqueen Rathian",
+    "nameJP": "紫毒姫リオレイア",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（雌火龍/櫻火龍生態等級S + 毒屬性魔物3體以上）",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 8,
+      "crit": 1,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "絆技強化【小～特】",
+      "存在感【小～特】",
+      "KO術【小～特】",
+      "火属性防御力強化【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "クイーンヴェノム",
+      "フレイムテンペスト",
+      "ハイヴェノムスイープ"
+    ],
+    "mutatedFrom": {
+      "source": "雌火龍 / 櫻火龍",
+      "condition": "①雌火龍或櫻火龍生態等級S ②生態系中有3隻以上持毒的魔物"
+    }
+  },
+  {
+    "id": "rathalos",
+    "name": "火龍",
+    "nameEN": "Rathalos",
+    "nameJP": "リオレウス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      },
+      {
+        "condition": "憤怒【滯空】",
+        "type": "速度"
+      }
+    ],
+    "locations": "桑提亞：聖域・舊都拉茲里恩",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 7,
+      "crit": 1,
+      "speed": 6,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "微耐",
+      "dragon": "大弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "豪火球",
+      "見切り",
+      "ヴェノムストライク"
+    ],
+    "canMutateTo": [
+      {
+        "result": "蒼火龍",
+        "resultJP": "リオレウス亜種",
+        "condition": "火龍生態等級A以上"
+      },
+      {
+        "result": "黑炎王火龍",
+        "resultJP": "黒炎王リオレウス",
+        "condition": "①火龍或蒼火龍生態等級S ②生態系中有4隻以上飛龍種"
+      }
+    ]
+  },
+  {
+    "id": "azure_rathalos",
+    "name": "蒼火龍",
+    "nameEN": "Azure Rathalos",
+    "nameJP": "リオレウス亜種",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      },
+      {
+        "condition": "憤怒【滯空】",
+        "type": "速度"
+      }
+    ],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（火龍生態等級A），再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 8,
+      "crit": 1,
+      "speed": 6,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "微耐",
+      "ice": "弱點",
+      "dragon": "大弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "フレイムオーラ",
+      "フレイムテンペスト",
+      "ファイアブレス"
+    ],
+    "canMutateTo": [
+      {
+        "result": "黑炎王火龍",
+        "resultJP": "黒炎王リオレウス",
+        "condition": "①火龍或蒼火龍生態等級S ②生態系中有4隻以上飛龍種"
+      }
+    ],
+    "mutatedFrom": {
+      "source": "火龍",
+      "condition": "火龍生態等級A以上"
+    }
+  },
+  {
+    "id": "dreadking_rathalos",
+    "name": "黑炎王火龍",
+    "nameEN": "Dreadking Rathalos",
+    "nameJP": "黒炎王リオレウス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（火龍/蒼火龍生態等級S + 飛龍種4體以上）",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 9,
+      "crit": 1,
+      "speed": 6,
+      "defense": 2,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "エクスプロドブラスト",
+      "エクスプロドブレス",
+      "イグニッションキック"
+    ],
+    "mutatedFrom": {
+      "source": "火龍 / 蒼火龍",
+      "condition": "①火龍或蒼火龍生態等級S ②生態系中有4隻以上飛龍種"
+    }
+  },
+  {
+    "id": "barioth",
+    "name": "冰牙龍",
+    "nameEN": "Barioth",
+    "nameJP": "ベリオロス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "-（侵獸巢穴）",
+    "obtainMethod": "桑提亞：冰河北東的侵獸巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "冰",
+      "abilities": {
+        "fly": true,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 6,
+      "crit": 6,
+      "speed": 8,
+      "defense": 6,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "耐性",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "破龍力10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "危機感【小～特】",
+      "真っ向勝負師【小～特】",
+      "氷属性防御力強化【小～特】",
+      "属性特攻・破竜【小～特】",
+      "絆技強化【小～特】",
+      "耐スキル封じ【小～特】",
+      "根性【小～中】",
+      "氷属性攻撃力強化【小～特】",
+      "ダイヤモンドレイド",
+      "アイスバースト",
+      "スノースプラッシュ"
+    ],
+    "canMutateTo": [
+      {
+        "result": "砂冰牙龍",
+        "resultJP": "ベリオロス亜種",
+        "condition": "冰牙龍生態等級A以上"
+      }
+    ]
+  },
+  {
+    "id": "sand_barioth",
+    "name": "砂冰牙龍",
+    "nameEN": "Sand Barioth",
+    "nameJP": "ベリオロス亜種",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（冰牙龍生態等級A），再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "無",
+      "abilities": {
+        "fly": true,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 7,
+      "crit": 6,
+      "speed": 8,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "大弱點",
+      "dragon": "微耐"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "オールチェイスS",
+      "ゲイルトラップ",
+      "デザートスプラッシュ"
+    ],
+    "mutatedFrom": {
+      "source": "冰牙龍",
+      "condition": "冰牙龍生態等級A以上"
+    }
+  },
+  {
+    "id": "nargacuga",
+    "name": "迅龍",
+    "nameEN": "Nargacuga",
+    "nameJP": "ナルガクルガ",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "-（侵獸巢穴）",
+    "obtainMethod": "卡納爾塔密林-恩惠之丘東側的侵獸巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": false,
+        "stealth": true,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 5,
+      "crit": 8,
+      "speed": 10,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "微耐",
+      "dragon": "普通"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "刃研ぎ",
+      "トゲ弾",
+      "キラーテイル"
+    ],
+    "canMutateTo": [
+      {
+        "result": "綠迅龍",
+        "resultJP": "ナルガクルガ亜種",
+        "condition": "迅龍生態等級A以上"
+      },
+      {
+        "result": "白疾風迅龍",
+        "resultJP": "白疾風ナルガクルガ",
+        "condition": "①迅龍或綠迅龍生態等級S ②同生態系中有2隻以上擅長使用風的魔物"
+      }
+    ]
+  },
+  {
+    "id": "silverwind_nargacuga",
+    "name": "白疾風迅龍",
+    "nameEN": "Silverwind Nargacuga",
+    "nameJP": "白疾風ナルガクルガ",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（迅龍/綠迅龍生態等級S + 風系魔物2體以上）",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": false,
+        "stealth": true,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 10,
+      "speed": 10,
+      "defense": 1,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "真空波",
+      "白影残",
+      "追尾トゲ弾"
+    ],
+    "mutatedFrom": {
+      "source": "迅龍 / 綠迅龍",
+      "condition": "①迅龍或綠迅龍生態等級S ②同生態系中有2隻以上擅長使用風的魔物"
+    }
+  },
+  {
+    "id": "green_nargacuga",
+    "name": "綠迅龍",
+    "nameEN": "Green Nargacuga",
+    "nameJP": "ナルガクルガ亜種",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（迅龍生態等級A），再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": false,
+        "stealth": true,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 6,
+      "crit": 8,
+      "speed": 10,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "微耐",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "隠密",
+      "気絶トゲ弾",
+      "アサシンテイル"
+    ],
+    "canMutateTo": [
+      {
+        "result": "白疾風迅龍",
+        "resultJP": "白疾風ナルガクルガ",
+        "condition": "①迅龍或綠迅龍生態等級S ②同生態系中有2隻以上擅長使用風的魔物"
+      }
+    ],
+    "mutatedFrom": {
+      "source": "迅龍",
+      "condition": "迅龍生態等級A以上"
+    }
+  },
+  {
+    "id": "legiana",
+    "name": "風漂龍",
+    "nameEN": "Legiana",
+    "nameJP": "レイギエナ",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒【滯空】",
+        "type": "力量"
+      },
+      {
+        "condition": "滯空",
+        "type": "技巧"
+      }
+    ],
+    "locations": "桑提亞：冰河",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "冰",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 1,
+      "speed": 7,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "普通",
+      "thunder": "大弱點",
+      "ice": "耐性",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "破龍力10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "巣守り【小～特】",
+      "危機感【小～特】",
+      "真っ向勝負師【小～特】",
+      "氷属性防御力強化【小～特】",
+      "属性特攻・破竜【小～特】",
+      "絆技強化【小～特】",
+      "耐スキル封じ【小～特】",
+      "根性【小～中】",
+      "氷属性攻撃力強化【小～特】",
+      "フリーズバースト",
+      "アイスドリル",
+      "フリーズウェイブ"
+    ]
+  },
+  {
+    "id": "astalos",
+    "name": "電龍",
+    "nameEN": "Astalos",
+    "nameJP": "ライゼクス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "-（侵獸巢穴）",
+    "obtainMethod": "亞茲萊爾領域-明鏡之湖北西崖奧的侵獸巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 8,
+      "crit": 6,
+      "speed": 8,
+      "defense": 4,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "弱點",
+      "thunder": "耐性",
+      "ice": "大弱點",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "破竜力強化【小～特】",
+      "属性特攻・部位【小～特】",
+      "シンクロ【小～特】",
+      "雷属性防御力強化【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "サンダースマッシュ",
+      "リベンジサンダー",
+      "プラズマカノン"
+    ],
+    "canMutateTo": [
+      {
+        "result": "青電主電龍",
+        "resultJP": "青電主ライゼクス",
+        "condition": "①電龍生態等級S ②雷屬性地區且生態系中有3隻以上雷屬性魔物"
+      }
+    ]
+  },
+  {
+    "id": "boltreaver_astalos",
+    "name": "青電主電龍",
+    "nameEN": "Boltreaver Astalos",
+    "nameJP": "青電主ライゼクス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（電龍生態等級S + 雷屬性區域且雷屬性魔物3體以上）",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 9,
+      "crit": 8,
+      "speed": 8,
+      "defense": 1,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "破竜力強化【小～特】",
+      "属性特攻・部位【小～特】",
+      "シンクロ【小～特】",
+      "雷属性防御力強化【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "ブルーボルテージ",
+      "ブループラズマ",
+      "レイブレード"
+    ],
+    "mutatedFrom": {
+      "source": "電龍",
+      "condition": "①電龍生態等級S ②雷屬性地區且生態系中有3隻以上雷屬性魔物"
+    }
+  },
+  {
+    "id": "tigrex",
+    "name": "轟龍",
+    "nameEN": "Tigrex",
+    "nameJP": "ティガレックス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "-（侵獸巢穴）",
+    "obtainMethod": "塔基爾坎-巨龍之骸南東的侵獸巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 1,
+      "speed": 7,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "大弱點",
+      "ice": "微耐",
+      "dragon": "弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "ヘビースピアー",
+      "ロックオン",
+      "ロックシューター"
+    ],
+    "canMutateTo": [
+      {
+        "result": "黑轟龍",
+        "resultJP": "ティガレックス亜種",
+        "condition": "轟龍生態等級A以上"
+      },
+      {
+        "result": "荒鉤爪轟龍",
+        "resultJP": "荒鉤爪ティガレックス",
+        "condition": "①轟龍或黑轟龍生態等級S ②生態系中有4隻以上力量型魔物"
+      }
+    ]
+  },
+  {
+    "id": "brute_tigrex",
+    "name": "黑轟龍",
+    "nameEN": "Brute Tigrex",
+    "nameJP": "ティガレックス亜種",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（轟龍生態等級A），再從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 9,
+      "crit": 1,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "弱點",
+      "ice": "微耐",
+      "dragon": "普通"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "速度2",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "轟咆哮",
+      "ヘビーストライク",
+      "ブレイクフィスト"
+    ],
+    "canMutateTo": [
+      {
+        "result": "荒鉤爪轟龍",
+        "resultJP": "荒鉤爪ティガレックス",
+        "condition": "①轟龍或黑轟龍生態等級S ②生態系中有4隻以上力量型魔物"
+      }
+    ],
+    "mutatedFrom": {
+      "source": "轟龍",
+      "condition": "轟龍生態等級A以上"
+    }
+  },
+  {
+    "id": "grimclaw_tigrex",
+    "name": "荒鉤爪轟龍",
+    "nameEN": "Grimclaw Tigrex",
+    "nameJP": "荒鉤爪ティガレックス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [],
+    "locations": "-（突然變異）",
+    "obtainMethod": "突然變異（轟龍/黑轟龍生態等級S + 力量型魔物4體以上）",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": true,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 10,
+      "crit": 1,
+      "speed": 7,
+      "defense": 1,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "精霊の加護【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "全属性防御力強化【小～特】",
+      "無属性防御力強化【小～特】",
+      "魂の絆【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "ヘビーランペイジ",
+      "グラウンドクラッシュ",
+      "ロックスラッガー"
+    ],
+    "mutatedFrom": {
+      "source": "轟龍 / 黑轟龍",
+      "condition": "①轟龍或黑轟龍生態等級S ②生態系中有4隻以上力量型魔物"
+    }
+  },
+  {
+    "id": "seregios",
+    "name": "千刃龍",
+    "nameEN": "Seregios",
+    "nameJP": "セルレギオス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "卡納爾塔密林：嚴界山",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "無",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 6,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "微耐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "耐即死【小～特】",
+      "相棒【小～特】",
+      "付与率アップ【小～特】",
+      "耐くらやみ【小～特】",
+      "無属性防御力強化【小～特】",
+      "追い打ち強化【小～特】",
+      "無属性攻撃力強化【小～特】",
+      "体力増強【小～特】",
+      "破裂刃鱗",
+      "猛撃の咆哮",
+      "千裂爪"
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸千刃龍",
+      "invasiveJP": "侵獣セルレギオス",
+      "region": "亞茲萊爾領域",
+      "location": "明鏡之湖西北懸崖（騎能游泳的隨行獸到圓圈處的上升氣流，切換成擂斯飛上去再往海角飛過去）",
+      "requirement": "含有「完美」或「精準」名詞技能的槌子（如完美命中、精準碎擊、精準重擊等）",
+      "method": "歸巢條件：在千刃龍咆哮後的下一回合，用含有「完美」或「精準」名詞的槌子技能贏得對決即可擊退。\n【回合攻略】\n第1回合：千刃龍一定用全體技，直接扣四顆愛心，建議夥伴帶艾蓮娜用根性撐過去。\n第2回合：艾蓮娜會吸引砲火，讓她扛下來（會倒）。\n第3回合：注意千刃龍咆哮的顏色，這會決定下一回合的對決屬性。\n第4回合：根據上回合咆哮判斷對決屬性（紅色＝力量、藍色＝速度、綠色＝技巧），用完美命中、精準碎擊、精準重擊等槌子技能贏得對決就能擊退。\n【咆哮判斷表】\n侵撃：襲擊之咆哮（攻擊力↑）→ 豪速鱗為力量\n侵撃：迅速之咆哮（速度↑）→ 豪速鱗為速度\n侵撃：堅牢之咆哮（防禦力↑）→ 豪速鱗為技巧\n如果沒看到咆哮名稱，也可以從千刃龍身上的BUFF圖示來判斷對決屬性。",
+      "unlocksMonster": "電龍"
+    }
+  },
+  {
+    "id": "gravios",
+    "name": "鎧龍",
+    "nameEN": "Gravios",
+    "nameJP": "グラビモス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "蓄熱",
+        "type": "技巧"
+      }
+    ],
+    "locations": "塔基爾坎：奇岩帶",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★5",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 5,
+      "crit": 1,
+      "speed": 3,
+      "defense": 10,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "耐性",
+      "fire": "微耐",
+      "water": "大弱點",
+      "thunder": "普通",
+      "ice": "普通",
+      "dragon": "弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "拡散熱線",
+      "睡眠ガス",
+      "キラータックル"
+    ]
+  },
+  {
+    "id": "black_gravios",
+    "name": "黑鎧龍",
+    "nameEN": "Black Gravios",
+    "nameJP": "グラビモス亜種",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "蓄熱",
+        "type": "技巧"
+      }
+    ],
+    "locations": "塔基爾坎：天惠砂海 / 塔基爾坎：死之淵",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": true
+      }
+    },
+    "stats": {
+      "hp": 10,
+      "attack": 6,
+      "crit": 1,
+      "speed": 3,
+      "defense": 8,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "微耐",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "普通",
+      "ice": "普通",
+      "dragon": "弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "カチコチボディ",
+      "溜め拡散熱線",
+      "熱線"
+    ]
+  },
+  {
+    "id": "khezu",
+    "name": "奇怪龍",
+    "nameEN": "Khezu",
+    "nameJP": "フルフル",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "帶電",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林：瀑隱冰窟",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★3",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 6,
+      "crit": 1,
+      "speed": 5,
+      "defense": 5,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "普通",
+      "thunder": "耐性",
+      "ice": "微耐",
+      "dragon": "普通"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "破龍力10",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "破竜力強化【小～特】",
+      "雷属性防御力強化【小～特】",
+      "相棒【小～特】",
+      "耐マヒ【小～特】",
+      "底力【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "咆哮",
+      "エナジーイーター",
+      "サンダーブレス"
+    ],
+    "invasiveInfo": {
+      "invasiveName": "侵獸奇怪龍",
+      "invasiveJP": "侵獣フルフル",
+      "region": "桑提亞",
+      "location": "冰河東北懸崖（夜間限定）",
+      "requirement": "有預防旋律的狩獵笛＋耐雷裝備",
+      "method": "歸巢條件：不讓竜氣獵食者成功（用雙重對決勝出），撐到第2次侵襲：死亡之聲。①第1-2回合用預防旋律防麻痺 ②第3-4回合贏得雙重對決（速度型對決） ③第5回合部位破壞+同步衝鋒。第2輪第3回合竜氣獵食者變為無屬性，必須用羈絆技擋",
+      "unlocksMonster": "冰牙龍"
+    }
+  },
+  {
+    "id": "red_khezu",
+    "name": "紅怪龍",
+    "nameEN": "Red Khezu",
+    "nameJP": "フルフル亜種",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "帶電",
+        "type": "力量"
+      },
+      {
+        "condition": "放電",
+        "type": "速度"
+      }
+    ],
+    "locations": "卡納爾塔密林：瀑隱冰窟 / 桑提亞：冰河",
+    "obtainMethod": "怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★4",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 1,
+      "speed": 5,
+      "defense": 3,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "大弱點",
+      "thunder": "耐性",
+      "ice": "普通",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "破龍力10",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "破竜力強化【小～特】",
+      "雷属性防御力強化【小～特】",
+      "相棒【小～特】",
+      "耐マヒ【小～特】",
+      "底力【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "サンダートラップ",
+      "サンダーエリア",
+      "サンダーファング"
+    ]
+  },
+  {
+    "id": "espinas",
+    "name": "棘龍",
+    "nameEN": "Espinas",
+    "nameJP": "エスピナス",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      },
+      {
+        "condition": "暴走",
+        "type": "力量"
+      }
+    ],
+    "locations": "亞茲萊爾領域：巨樹山口（西側洞窟內）/ 塔基爾坎：天惠砂海",
+    "obtainMethod": "巨樹山口洞窟歸巢後從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "火",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 7,
+      "attack": 8,
+      "crit": 1,
+      "speed": 7,
+      "defense": 3,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "elementalWeakness": {
+      "neutral": "耐性",
+      "fire": "耐性",
+      "water": "耐性",
+      "thunder": "耐性",
+      "ice": "耐性",
+      "dragon": "耐性"
+    },
+    "statusResistance": {
+      "poison": "❌",
+      "burn": "❌",
+      "paralysis": "❌❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐⭐",
+      "bleeding": "❌",
+      "blind": "⭐⭐⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "會心率7"
+    },
+    "genes": [
+      "火属性防御力強化【小～特】",
+      "自己回復【小～特】",
+      "ボマー【小～特】",
+      "耐やけど【小～特】",
+      "耐爆破やられ【小～特】",
+      "火属性攻撃力強化【小～特】",
+      "フェルノファイア",
+      "オールチェイスP",
+      "ヴェノムフレイム"
+    ]
+  },
+  {
+    "id": "rey_dau",
+    "name": "煌雷龍",
+    "nameEN": "Rey Dau",
+    "nameJP": "レ・ダウ",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎：死之淵",
+    "obtainMethod": "擊破煌雷龍後從怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "雷",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 6,
+      "attack": 7,
+      "crit": 1,
+      "speed": 7,
+      "defense": 5,
+      "stRecovery": 7,
+      "stInitial": 7
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "耐性",
+      "dragon": "大弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "會心率5",
+      "bingo5": "速度3"
+    },
+    "genes": [
+      "破竜力強化【中～特】",
+      "会心【小～特】",
+      "会心撃・絆【小～特】",
+      "雷属性防御力強化【小～特】",
+      "スタミナ急速回復【小～特】",
+      "耐マヒ【小～特】",
+      "雷属性攻撃力強化【小～特】",
+      "レールガン",
+      "召雷",
+      "ライザーショット"
+    ]
+  },
+  {
+    "id": "arkveld",
+    "name": "鎖刃龍",
+    "nameEN": "Arkveld",
+    "nameJP": "アルシュベルド",
+    "species": "飛龍種",
+    "category": "飛龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "桑提亞：聖域・舊都拉茲里恩",
+    "obtainMethod": "擊敗鎖刃龍後在怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★6",
+      "attackElement": "龍",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 8,
+      "crit": 1,
+      "speed": 6,
+      "defense": 5,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "耐性",
+      "fire": "大弱點",
+      "water": "大弱點",
+      "thunder": "大弱點",
+      "ice": "大弱點",
+      "dragon": "大弱點"
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力初始值10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "破竜力強化【大・特】",
+      "根性【大・特】",
+      "全属性防御力強化【大・特】",
+      "魂の絆【大・特】",
+      "体力増強【大・特】",
+      "チェーンシュタルク",
+      "カイザーブレード",
+      "ブレードチャージ"
+    ]
+  },
+  {
+    "id": "velkhana",
+    "name": "冰咒龍",
+    "nameEN": "Velkhana",
+    "nameJP": "イヴェルカーナ",
+    "species": "古龍種",
+    "category": "古龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "寒冰護體",
+        "type": "速度"
+      },
+      {
+        "condition": "霧冰護體",
+        "type": "力量"
+      }
+    ],
+    "locations": "桑提亞：冰河",
+    "obtainMethod": "冰河天變古流戰討伐後，在怪物巢穴取得蛋",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "冰",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 9,
+      "attack": 8,
+      "crit": 1,
+      "speed": 7,
+      "defense": 7,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "耐性",
+      "dragon": "弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "破龍力10",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "危機感【大・特】",
+      "属性特攻・破竜【大・特】",
+      "根性【大・特】",
+      "不屈【大・特】",
+      "魂の絆【大・特】",
+      "ホワイトアウト",
+      "アイシクルショック",
+      "アイシクルブレス"
+    ]
+  },
+  {
+    "id": "namielle",
+    "name": "溟波龍",
+    "nameEN": "Namielle",
+    "nameJP": "ネロミェール",
+    "species": "古龍種",
+    "category": "古龍種",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "蓄水",
+        "type": "速度"
+      },
+      {
+        "condition": "枯竭",
+        "type": "力量"
+      }
+    ],
+    "locations": "亞茲萊爾領域：明鏡之湖",
+    "obtainMethod": "明鏡之湖天變古流戰討伐後，在怪物巢穴取得蛋",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "水",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 10,
+      "attack": 7,
+      "crit": 1,
+      "speed": 6,
+      "defense": 8,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "微耐",
+      "ice": "弱點",
+      "dragon": "弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐⭐",
+      "burn": "⭐⭐",
+      "paralysis": "❌",
+      "sleep": "❌",
+      "blastblight": "⭐⭐",
+      "bleeding": "❌",
+      "blind": "⭐⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "會心率3",
+      "bingo3": "速度2",
+      "bingo5": "耐力恢復力4"
+    },
+    "genes": [
+      "耐状態異常【大・特】",
+      "根性【大・特】",
+      "スタミナ増強【大・特】",
+      "付与率アップ【大・特】",
+      "魂の絆【大・特】",
+      "ヴロ・エクリクシス",
+      "ネロヴロ・コート",
+      "ネロ・ストローム"
+    ]
+  },
+  {
+    "id": "malzeno",
+    "name": "爵銀龍",
+    "nameEN": "Malzeno",
+    "nameJP": "メルゼナ",
+    "species": "古龍種",
+    "category": "古龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "封龍",
+        "type": "速度"
+      },
+      {
+        "condition": "血氣",
+        "type": "技巧"
+      }
+    ],
+    "locations": "桑提亞：聖域・舊都拉茲里恩",
+    "obtainMethod": "擊敗爵銀龍後在怪物巢穴取得蛋並孵化",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "龍",
+      "abilities": {
+        "fly": true,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": true,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 8,
+      "attack": 8,
+      "crit": 1,
+      "speed": 9,
+      "defense": 6,
+      "stRecovery": 4,
+      "stInitial": 10
+    },
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "微耐",
+      "thunder": "耐性",
+      "ice": "弱點",
+      "dragon": "大弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    },
+    "bingoBonus": {
+      "bingo2": "速度1",
+      "bingo3": "耐力初始值10",
+      "bingo5": "破龍力15"
+    },
+    "genes": [
+      "会心【大・特】",
+      "根性【大・特】",
+      "ダンサー【大・特】",
+      "魂の絆【大・特】",
+      "ダークロード",
+      "ナイトメアクレイドル",
+      "ナイトサーヴァント"
+    ]
+  },
+  {
+    "id": "yama_tsukami",
+    "name": "浮岳龍",
+    "nameEN": "Yama Tsukami",
+    "nameJP": "ヤマツカミ",
+    "species": "古龍種",
+    "category": "古龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "張口",
+        "type": "速度"
+      },
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "待補充",
+    "obtainMethod": "待補充",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "普通",
+      "thunder": "耐性",
+      "ice": "弱點",
+      "dragon": "大弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "thunder_serpent_narwa",
+    "name": "雷神龍",
+    "nameEN": "Thunder Serpent Narwa",
+    "nameJP": "ナルハタタヒメ",
+    "species": "古龍種",
+    "category": "古龍種",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "帶電",
+        "type": "技巧"
+      }
+    ],
+    "locations": "待補充",
+    "obtainMethod": "待補充",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "普通",
+      "thunder": "耐性",
+      "ice": "大弱點",
+      "dragon": "弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "wind_serpent_ibushi",
+    "name": "風神龍",
+    "nameEN": "Wind Serpent Ibushi",
+    "nameJP": "イブシマキヒコ",
+    "species": "古龍種",
+    "category": "古龍種",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "待補充",
+    "obtainMethod": "待補充",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "普通",
+      "thunder": "微耐",
+      "ice": "耐性",
+      "dragon": "弱點"
+    },
+    "statusResistance": {
+      "poison": "⭐⭐",
+      "burn": "⭐",
+      "paralysis": "❌",
+      "sleep": "❌❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "honed_glavenus",
+    "name": "強化斬龍",
+    "nameEN": "Honed Glavenus",
+    "nameJP": "強化竜ディノバルド",
+    "species": "獸龍種",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "赤熱化【尾巴】",
+        "type": "力量"
+      },
+      {
+        "condition": "赤熱化【喉嚨】",
+        "type": "技巧"
+      }
+    ],
+    "locations": "待補充",
+    "obtainMethod": "待補充",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "微耐",
+      "ice": "弱點",
+      "dragon": "大弱點"
+    }
+  },
+  {
+    "id": "bound_azure_rathalos",
+    "name": "超龍化蒼火龍",
+    "nameEN": "Bound Azure Rathalos",
+    "nameJP": "超龍化リオレウス亜種",
+    "species": "飛龍種",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      },
+      {
+        "condition": "超龍化解放",
+        "type": "技巧"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "微耐",
+      "ice": "弱點",
+      "dragon": "大弱點"
+    },
+    "statusResistance": {
+      "poison": "❌",
+      "burn": "❌",
+      "paralysis": "⭐",
+      "sleep": "❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "bound_lunagaron",
+    "name": "超龍化冰狼龍",
+    "nameEN": "Bound Lunagaron",
+    "nameJP": "超龍化ルナガロン",
+    "species": "牙龍種",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      },
+      {
+        "condition": "超龍化解放",
+        "type": "技巧"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "耐性",
+      "dragon": "普通"
+    },
+    "statusResistance": {
+      "poison": "⭐",
+      "burn": "⭐⭐",
+      "paralysis": "❌",
+      "sleep": "❌",
+      "blastblight": "⭐",
+      "bleeding": "⭐",
+      "blind": "❌❌",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "exotic_velocidrome",
+    "name": "珍種迅猛龍王",
+    "nameEN": "Exotic Velocidrome",
+    "nameJP": "珍種ドスランポス",
+    "species": "鳥龍種",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "普通",
+      "thunder": "普通",
+      "ice": "大弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "exotic_seregios",
+    "name": "珍種千刃龍",
+    "nameEN": "Exotic Seregios",
+    "nameJP": "珍種セルレギオス",
+    "species": "飛龍種",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "exotic_legiana",
+    "name": "珍種風漂龍",
+    "nameEN": "Exotic Legiana",
+    "nameJP": "珍種レイギエナ",
+    "species": "飛龍種",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒【滯空】",
+        "type": "力量"
+      },
+      {
+        "condition": "滯空",
+        "type": "技巧"
+      }
+    ]
+  },
+  {
+    "id": "exotic_nibelsnarf",
+    "name": "珍種潛口龍",
+    "nameEN": "Exotic Nibelsnarf",
+    "nameJP": "珍種ハプルボッカ",
+    "species": "海龍種",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ]
+  },
+  {
+    "id": "barrel_felyne",
+    "name": "木桶艾路",
+    "nameEN": "Barrel Felyne",
+    "nameJP": "タルアイルー",
+    "species": "-",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "-",
+    "specialAttacks": []
+  },
+  {
+    "id": "dos_poogie",
+    "name": "噗吱豬",
+    "nameEN": "Dos Poogie",
+    "nameJP": "ドスプーギー",
+    "species": "-",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "力量",
+    "specialAttacks": [],
+    "locations": "-（任務）",
+    "obtainMethod": "完成任務「プーギーハント・其之4」後取得蛋並孵化",
+    "rideInfo": {
+      "star": "★7",
+      "attackElement": "無",
+      "abilities": {
+        "fly": false,
+        "climb": false,
+        "swim": false,
+        "jump": true,
+        "roar": true,
+        "stealth": false,
+        "melee": true,
+        "breath": false,
+        "burrow": false
+      }
+    },
+    "stats": {
+      "hp": 5,
+      "attack": 10,
+      "crit": 1,
+      "speed": 10,
+      "defense": 1,
+      "stRecovery": 10,
+      "stInitial": 4
+    },
+    "bingoBonus": {
+      "bingo2": "破龍力5",
+      "bingo3": "耐力恢復力3",
+      "bingo5": "耐力初始值15"
+    },
+    "genes": [
+      "加速【大】",
+      "タイマン好き【大】",
+      "突撃の狼煙",
+      "全力タックル",
+      "ど根性タックル"
+    ]
+  },
+  {
+    "id": "great_dracophage_bug",
+    "name": "大龍蝕蟲",
+    "nameEN": "Great Dracophage Bug",
+    "nameJP": "ドス龍蝕蟲",
+    "species": "-",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "速度",
+    "specialAttacks": []
+  },
+  {
+    "id": "great_thunderbug",
+    "name": "大雷光蟲",
+    "nameEN": "Great Thunderbug",
+    "nameJP": "ドス雷光虫",
+    "species": "-",
+    "category": "特殊（劇情 / Exotic / Honed）",
+    "normalAttack": "速度",
+    "specialAttacks": []
+  },
+  {
+    "id": "tempered_namielle",
+    "name": "天變溟波龍",
+    "nameEN": "Tempered Namielle",
+    "nameJP": "天変ネロミェール",
+    "species": "古龍種",
+    "category": "天變古龍",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "水纏",
+        "type": "技巧"
+      },
+      {
+        "condition": "溟帶電",
+        "type": "速度"
+      }
+    ]
+  },
+  {
+    "id": "tempered_ibushi",
+    "name": "天變風神龍",
+    "nameEN": "Tempered Ibushi",
+    "nameJP": "天変イブシマキヒコ",
+    "species": "古龍種",
+    "category": "天變古龍",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "風纏",
+        "type": "力量"
+      }
+    ]
+  },
+  {
+    "id": "tempered_narwa",
+    "name": "天變雷神龍",
+    "nameEN": "Tempered Narwa",
+    "nameJP": "天変ナルハタタヒメ",
+    "species": "古龍種",
+    "category": "天變古龍",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "異體同心",
+        "type": "速度"
+      }
+    ]
+  },
+  {
+    "id": "tempered_yama_tsukami",
+    "name": "天變浮岳龍",
+    "nameEN": "Tempered Yama Tsukami",
+    "nameJP": "天変ヤマツカミ",
+    "species": "古龍種",
+    "category": "天變古龍",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "張口",
+        "type": "速度"
+      }
+    ]
+  },
+  {
+    "id": "tempered_velkhana",
+    "name": "天變冰咒龍",
+    "nameEN": "Tempered Velkhana",
+    "nameJP": "天変イヴェルカーナ",
+    "species": "古龍種",
+    "category": "天變古龍",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "冰纏",
+        "type": "速度"
+      },
+      {
+        "condition": "冰霧纏",
+        "type": "力量"
+      }
+    ]
+  },
+  {
+    "id": "invasive_arzuros",
+    "name": "侵獸青熊獸",
+    "nameEN": "Invasive Arzuros",
+    "nameJP": "侵獣アオアシラ",
+    "species": "牙獸種",
+    "category": "侵獸",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "侵化",
+        "type": "技巧"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "普通",
+      "thunder": "弱點",
+      "ice": "弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "invasive_diablos",
+    "name": "侵獸角龍",
+    "nameEN": "Invasive Diablos",
+    "nameJP": "侵獣ディアブロス",
+    "species": "飛龍種",
+    "category": "侵獸",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "侵化",
+        "type": "力量"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "弱點",
+      "thunder": "普通",
+      "ice": "大弱點",
+      "dragon": "弱點"
+    }
+  },
+  {
+    "id": "invasive_khezu",
+    "name": "侵獸白電龍",
+    "nameEN": "Invasive Khezu",
+    "nameJP": "侵獣フルフル",
+    "species": "飛龍種",
+    "category": "侵獸",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "侵化",
+        "type": "力量"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "普通",
+      "thunder": "耐性",
+      "ice": "普通",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "invasive_nerscylla",
+    "name": "侵獸影蜘蛛",
+    "nameEN": "Invasive Nerscylla",
+    "nameJP": "侵獣ネルスキュラ",
+    "species": "鋏角種",
+    "category": "侵獸",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "侵化",
+        "type": "速度"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "invasive_odogaron",
+    "name": "侵獸慘爪龍",
+    "nameEN": "Invasive Odogaron",
+    "nameJP": "侵獣オドガロン",
+    "species": "牙龍種",
+    "category": "侵獸",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "侵化",
+        "type": "技巧"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "大弱點",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "invasive_plesioth",
+    "name": "侵獸水龍",
+    "nameEN": "Invasive Plesioth",
+    "nameJP": "侵獣ガノトトス",
+    "species": "魚龍種",
+    "category": "侵獸",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      },
+      {
+        "condition": "侵化態",
+        "type": "技巧"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "微耐",
+      "thunder": "大弱點",
+      "ice": "微耐",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "invasive_seregios",
+    "name": "侵獸千刃龍",
+    "nameEN": "Invasive Seregios",
+    "nameJP": "侵獣セルレギオス",
+    "species": "飛龍種",
+    "category": "侵獸",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "侵化",
+        "type": "技巧"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "微耐",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "invasive_shogun_ceanataur",
+    "name": "侵獸鎌蟹",
+    "nameEN": "Invasive Shogun Ceanataur",
+    "nameJP": "侵獣ショウグンギザミ",
+    "species": "甲殼種",
+    "category": "侵獸",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "侵化",
+        "type": "速度"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "微耐",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "invasive_yian_garuga",
+    "name": "侵獸黑狼鳥",
+    "nameEN": "Invasive Yian Garuga",
+    "nameJP": "侵獣イャンガルルガ",
+    "species": "鳥龍種",
+    "category": "侵獸",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "侵化",
+        "type": "力量"
+      }
+    ],
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "微耐",
+      "ice": "普通",
+      "dragon": "弱點"
+    },
+    "statusResistance": {
+      "poison": "❌",
+      "burn": "❌",
+      "paralysis": "⭐⭐",
+      "sleep": "❌",
+      "blastblight": "⭐⭐⭐",
+      "bleeding": "❌",
+      "blind": "⭐⭐",
+      "stun": "⭐",
+      "typeseal": "⭐",
+      "skillseal": "⭐",
+      "cyclone": "⭐",
+      "ko": "⭐"
+    }
+  },
+  {
+    "id": "feral_chatacabra",
+    "name": "兇異纏蛙",
+    "nameEN": "Feral Chatacabra",
+    "nameJP": "凶異チャタカブラ",
+    "species": "兩棲種",
+    "category": "兇異魔物",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "鑛物纏身",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域：灰之道（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "弱點",
+      "thunder": "微耐",
+      "ice": "大弱點",
+      "dragon": "耐性"
+    }
+  },
+  {
+    "id": "feral_paolumu",
+    "name": "兇異浮空龍",
+    "nameEN": "Feral Paolumu",
+    "nameJP": "凶異パオウルムー",
+    "species": "飛龍種",
+    "category": "兇異魔物",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "飛行",
+        "type": "速度"
+      }
+    ],
+    "locations": "亞茲萊爾領域：巨樹山口",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "微耐",
+      "thunder": "耐性",
+      "ice": "普通",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "feral_velocidrome",
+    "name": "兇異迅猛龍王",
+    "nameEN": "Feral Velocidrome",
+    "nameJP": "凶異ドスランポス",
+    "species": "鳥龍種",
+    "category": "兇異魔物",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "亞茲萊爾領域（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "大弱點",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_gypceros",
+    "name": "兇異毒怪鳥",
+    "nameEN": "Feral Gypceros",
+    "nameJP": "凶異ゲリョス",
+    "species": "鳥龍種",
+    "category": "兇異魔物",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "技巧"
+      }
+    ],
+    "locations": "亞茲萊爾領域（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "耐性",
+      "ice": "弱點",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "feral_yian_kut_ku",
+    "name": "兇異怪鳥",
+    "nameEN": "Feral Yian Kut-Ku",
+    "nameJP": "凶異イャンクック",
+    "species": "鳥龍種",
+    "category": "兇異魔物",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "亞茲萊爾領域（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "微耐",
+      "thunder": "弱點",
+      "ice": "大弱點",
+      "dragon": "弱點"
+    }
+  },
+  {
+    "id": "feral_somnacanth",
+    "name": "兇異人魚龍",
+    "nameEN": "Feral Somnacanth",
+    "nameJP": "凶異イソネミクニ",
+    "species": "海龍種",
+    "category": "兇異魔物",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "豎尾",
+        "type": "速度"
+      }
+    ],
+    "locations": "卡納爾塔密林（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "微耐",
+      "thunder": "耐性",
+      "ice": "大弱點",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "feral_great_izuchi",
+    "name": "兇異鐮鼬龍王",
+    "nameEN": "Feral Great Izuchi",
+    "nameJP": "凶異オサイズチ",
+    "species": "鳥龍種",
+    "category": "兇異魔物",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "普通",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_aknosom",
+    "name": "兇異傘鳥",
+    "nameEN": "Feral Aknosom",
+    "nameJP": "凶異アケノシルム",
+    "species": "鳥龍種",
+    "category": "兇異魔物",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "弱點",
+      "thunder": "大弱點",
+      "ice": "耐性",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_nerscylla",
+    "name": "兇異影蜘蛛",
+    "nameEN": "Feral Nerscylla",
+    "nameJP": "凶異ネルスキュラ",
+    "species": "鋏角種",
+    "category": "兇異魔物",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "亞茲萊爾領域：明鏡之湖",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "微耐",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "feral_brachydios",
+    "name": "兇異碎龍",
+    "nameEN": "Feral Brachydios",
+    "nameJP": "凶異ブラキディオス",
+    "species": "獸龍種",
+    "category": "兇異魔物",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "黏菌活化",
+        "type": "速度"
+      },
+      {
+        "condition": "憤怒",
+        "type": "力量"
+      }
+    ],
+    "locations": "亞茲萊爾領域：厄石之森",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "弱點",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "耐性"
+    }
+  },
+  {
+    "id": "feral_bishaten",
+    "name": "兇異天狗獸",
+    "nameEN": "Feral Bishaten",
+    "nameJP": "凶異ビシュテンゴ",
+    "species": "牙獸種",
+    "category": "兇異魔物",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "尾巴站立",
+        "type": "速度"
+      }
+    ],
+    "locations": "卡納爾塔密林：啼吠之森",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "微耐",
+      "thunder": "耐性",
+      "ice": "大弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_tetranadon",
+    "name": "兇異河童蛙",
+    "nameEN": "Feral Tetranadon",
+    "nameJP": "凶異ヨツミワドウ",
+    "species": "兩棲種",
+    "category": "兇異魔物",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "吃撐",
+        "type": "技巧"
+      }
+    ],
+    "locations": "卡納爾塔密林：瀑隱冰窟",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "普通",
+      "water": "耐性",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_espinas",
+    "name": "兇異棘龍",
+    "nameEN": "Feral Espinas",
+    "nameJP": "凶異エスピナス",
+    "species": "飛龍種",
+    "category": "兇異魔物",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      },
+      {
+        "condition": "暴走",
+        "type": "力量"
+      }
+    ],
+    "locations": "卡納爾塔密林：嚴界山",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "耐性",
+      "fire": "耐性",
+      "water": "耐性",
+      "thunder": "耐性",
+      "ice": "耐性",
+      "dragon": "耐性"
+    }
+  },
+  {
+    "id": "feral_tobi_kadachi",
+    "name": "兇異飛雷龍",
+    "nameEN": "Feral Tobi-Kadachi",
+    "nameJP": "凶異トビカガチ",
+    "species": "牙龍種",
+    "category": "兇異魔物",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "帶電",
+        "type": "技巧"
+      }
+    ],
+    "locations": "卡納爾塔密林：恩惠之丘",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "弱點",
+      "thunder": "耐性",
+      "ice": "微耐",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_barroth",
+    "name": "兇異土砂龍",
+    "nameEN": "Feral Barroth",
+    "nameJP": "凶異ボルボロス",
+    "species": "獸龍種",
+    "category": "兇異魔物",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "泥鎧",
+        "type": "技巧"
+      }
+    ],
+    "locations": "塔基爾坎：巨龍之骸",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "微耐",
+      "fire": "大弱點",
+      "water": "耐性",
+      "thunder": "普通",
+      "ice": "弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_glavenus",
+    "name": "兇異斬龍",
+    "nameEN": "Feral Glavenus",
+    "nameJP": "凶異ディノバルド",
+    "species": "獸龍種",
+    "category": "兇異魔物",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "蓄熱",
+        "type": "技巧"
+      },
+      {
+        "condition": "紅刃",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎：天惠砂海",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "微耐",
+      "ice": "耐性",
+      "dragon": "弱點"
+    }
+  },
+  {
+    "id": "feral_gravios",
+    "name": "兇異鎧龍",
+    "nameEN": "Feral Gravios",
+    "nameJP": "凶異グラビモス",
+    "species": "飛龍種",
+    "category": "兇異魔物",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "蓄熱",
+        "type": "技巧"
+      }
+    ],
+    "locations": "塔基爾坎：奇岩帶",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "耐性",
+      "fire": "微耐",
+      "water": "微耐",
+      "thunder": "大弱點",
+      "ice": "弱點",
+      "dragon": "弱點"
+    }
+  },
+  {
+    "id": "feral_legiana",
+    "name": "兇異風漂龍",
+    "nameEN": "Feral Legiana",
+    "nameJP": "凶異レイギエナ",
+    "species": "飛龍種",
+    "category": "兇異魔物",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "憤怒【滯空】",
+        "type": "力量"
+      },
+      {
+        "condition": "滯空",
+        "type": "技巧"
+      }
+    ],
+    "locations": "桑提亞：榮都古道",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "弱點",
+      "water": "普通",
+      "thunder": "大弱點",
+      "ice": "耐性",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_magnamalo",
+    "name": "兇異怨虎龍",
+    "nameEN": "Feral Magnamalo",
+    "nameJP": "凶異マガイマガド",
+    "species": "牙龍種",
+    "category": "兇異魔物",
+    "normalAttack": "速度",
+    "specialAttacks": [
+      {
+        "condition": "鬼火臨界",
+        "type": "技巧"
+      },
+      {
+        "condition": "鬼火纏身",
+        "type": "力量"
+      }
+    ],
+    "locations": "桑提亞：聖域・舊都拉茲里恩",
+    "obtainMethod": "-（解鎖營地）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "大弱點",
+      "thunder": "普通",
+      "ice": "大弱點",
+      "dragon": "微耐"
+    }
+  },
+  {
+    "id": "feral_yama_tsukami",
+    "name": "兇異浮岳龍",
+    "nameEN": "Feral Yama Tsukami",
+    "nameJP": "凶異ヤマツカミ",
+    "species": "古龍種",
+    "category": "兇異魔物",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "張口",
+        "type": "速度"
+      }
+    ],
+    "locations": "-（劇情Boss）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "微耐",
+      "water": "普通",
+      "thunder": "耐性",
+      "ice": "弱點",
+      "dragon": "大弱點"
+    }
+  },
+  {
+    "id": "feral_ajarakan",
+    "name": "兇異赫猿獸",
+    "nameEN": "Feral Ajarakan",
+    "nameJP": "凶異アジャラカン",
+    "species": "牙獸種",
+    "category": "兇異魔物",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "赤熱化",
+        "type": "力量"
+      }
+    ],
+    "locations": "塔基爾坎（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "弱點",
+      "thunder": "微耐",
+      "ice": "大弱點",
+      "dragon": "普通"
+    }
+  },
+  {
+    "id": "feral_rakna_kadaki",
+    "name": "兇異妃蜘蛛",
+    "nameEN": "Feral Rakna-Kadaki",
+    "nameJP": "凶異ヤツカダキ",
+    "species": "鋏角種",
+    "category": "兇異魔物",
+    "normalAttack": "技巧",
+    "specialAttacks": [
+      {
+        "condition": "蓄絲(腳)",
+        "type": "技巧"
+      },
+      {
+        "condition": "蓄絲(繭)",
+        "type": "速度"
+      }
+    ],
+    "locations": "塔基爾坎（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "耐性",
+      "water": "微耐",
+      "thunder": "大弱點",
+      "ice": "普通",
+      "dragon": "弱點"
+    }
+  },
+  {
+    "id": "feral_blangonga",
+    "name": "兇異雪獅子王",
+    "nameEN": "Feral Blangonga",
+    "nameJP": "凶異ドドブランゴ",
+    "species": "牙獸種",
+    "category": "兇異魔物",
+    "normalAttack": "力量",
+    "specialAttacks": [
+      {
+        "condition": "憤怒",
+        "type": "速度"
+      }
+    ],
+    "locations": "桑提亞（劇情）",
+    "obtainMethod": "-（劇情Boss）",
+    "elementalWeakness": {
+      "neutral": "普通",
+      "fire": "大弱點",
+      "water": "弱點",
+      "thunder": "微耐",
+      "ice": "微耐",
+      "dragon": "微耐"
+    }
+  }
+]
